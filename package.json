@@ -1,0 +1,23 @@
+{
+  "name": "ht1_ayd_202000812",
+  "version": "1.0.0",
+  "description": "API REST de la Hoja de Trabajo 1 - Analisis y Diseno de Sistemas 1",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JRMichicoj/HT1_AYD_202000812.git"
+  },
+  "keywords": [],
+  "author": "Jose",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JRMichicoj/HT1_AYD_202000812/issues"
+  },
+  "homepage": "https://github.com/JRMichicoj/HT1_AYD_202000812#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
