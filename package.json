@@ -1,6 +1,6 @@
 {
   "name": "ht1_ayd_202000812",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "API REST de la Hoja de Trabajo 1 - Analisis y Diseno de Sistemas 1",
   "main": "src/server.js",
   "scripts": {
