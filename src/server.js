@@ -7,7 +7,7 @@ app.get('/api', (req, res) => {
   res.json({
     nombre: 'José',
     carnet: '202000812',
-    cancionFavorita: 'King of My Heart'
+    album: 'Starlight'
   });
 });
 
